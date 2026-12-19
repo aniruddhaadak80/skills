@@ -1,5 +1,5 @@
 {
- "count": 594,
+ "count": 595,
  "skills": [
   {
    "slug": "rag-pipelines-chunking-strategy",
@@ -3430,6 +3430,25 @@
     "analytics",
     "retention",
     "product",
+    "data-science",
+    "exploratory-analysis"
+   ]
+  },
+  {
+   "slug": "eda-feature-engineering",
+   "title": "Engineer features without data leakage",
+   "description": "Engineer point-in-time features for reliable model evaluation by keeping target encoding, imputation, scaling, aggregation, and feature selection inside leakage-safe validation boundaries. Activate this skill when building churn or lead-scoring features from mutable CRM fields, credit or fraud features from post-outcome account states, or forecasts from time-indexed inventory and sales data.",
+   "track": "data-science",
+   "trackLabel": "Data Science & Analytics",
+   "domain": "exploratory-analysis",
+   "level": "advanced",
+   "minutes": 40,
+   "tags": [
+    "feature-engineering",
+    "target-encoding",
+    "temporal-validation",
+    "leakage-audit",
+    "scikit-learn",
     "data-science",
     "exploratory-analysis"
    ]
