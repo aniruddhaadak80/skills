@@ -16,7 +16,7 @@
 
 ---
 
-**580 curated skills** and counting. A library of **production-grade [Agent Skills](https://agentskills.io)** (`SKILL.md` procedures) that give coding agents — OpenCode, Claude Code, Cursor, Codex, Copilot, Gemini CLI and **75+ more** — the procedural knowledge of an entire senior team across dozens of professions.
+**586 curated skills** and counting. A library of **production-grade [Agent Skills](https://agentskills.io)** (`SKILL.md` procedures) that give coding agents — OpenCode, Claude Code, Cursor, Codex, Copilot, Gemini CLI and **75+ more** — the procedural knowledge of an entire senior team across dozens of professions.
 
 Every skill contains: concrete numbered steps, common pitfalls, success signals/KPIs, and copy-paste commands. Authored from real workflows — no filler, no near-duplicate stamping, no AI slop.
 
@@ -52,7 +52,7 @@ Your agent discovers installed skills automatically and activates them on demand
 **Data, Science & Research**
 | Track | Sample skills |
 |---|---|
-| 📊 Data Science | Dataset health checks · trustworthy A/B tests · leakage prevention · metric contracts |
+| 📊 Data Science | Dataset health checks · leakage-safe feature engineering · trustworthy A/B tests · leakage prevention · metric contracts |
 | 🧮 ML Research | Paper reproduction protocol · ablation design · benchmark integrity · datasheets |
 | 🧬 Biotech & Pharma | Sequencing QC · variant calling SOPs · sample lineage · GxP documentation · clinical data |
 | 🔬 Scientific Research | Power analysis · control design · computational reproducibility · grant narratives |
@@ -160,14 +160,13 @@ The architecture is built to reach six figures of skills without quality collaps
 Every merged PR earns you a place on the auto-updated contributors wall below.
 
 <!-- CONTRIBUTORS:START -->
-## 🌟 Contributors (2)
+## 🌟 Contributors (1)
 
 Thank you to everyone who has helped build the Agent Skills Directory!
 
 | Contributor | Contributions |
 |---|---|
-| [![@aniruddhaadak80](https://avatars.githubusercontent.com/u/127435065?s=60&v=4)](https://github.com/aniruddhaadak80) [@aniruddhaadak80](https://github.com/aniruddhaadak80) | 42 |
-| [![@eddyflores100-lang](https://avatars.githubusercontent.com/u/259931436?s=60&v=4)](https://github.com/eddyflores100-lang) [@eddyflores100-lang](https://github.com/eddyflores100-lang) | 1 |
+| [![@aniruddhaadak80](https://avatars.githubusercontent.com/u/127435065?s=60&v=4)](https://github.com/aniruddhaadak80) [@aniruddhaadak80](https://github.com/aniruddhaadak80) | 30 |
 
 
 <!-- CONTRIBUTORS:END -->
