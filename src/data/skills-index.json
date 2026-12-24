@@ -1,5 +1,5 @@
 {
- "count": 594,
+ "count": 595,
  "skills": [
   {
    "slug": "rag-pipelines-chunking-strategy",
@@ -4403,6 +4403,23 @@
     "education",
     "communication",
     "health-literacy",
+    "healthcare-clinical",
+    "quality-informatics"
+   ]
+  },
+  {
+   "slug": "quality-informatics-clinical-calculator-unit-validation",
+   "title": "Verify units and bounds before clinical scoring",
+   "description": "Prevent silent tenfold errors by checking SI versus US units, physiological bounds, and exclusions before running clinical calculators.",
+   "track": "healthcare-clinical",
+   "trackLabel": "Healthcare & Clinical",
+   "domain": "quality-informatics",
+   "level": "foundation",
+   "minutes": 15,
+   "tags": [
+    "calculators",
+    "clinical-informatics",
+    "patient-safety",
     "healthcare-clinical",
     "quality-informatics"
    ]

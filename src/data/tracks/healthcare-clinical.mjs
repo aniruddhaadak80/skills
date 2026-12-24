@@ -113,6 +113,25 @@ export const track = {
             "Involve caregiver present for the final teach-back round"
           ],
           pitfalls: ["'Any questions?' treated as comprehension verification", "Handing printed sheets instead of confirming understanding"]
+        },
+        {
+          id: "clinical-calculator-unit-validation",
+          title: "Verify units and bounds before clinical scoring",
+          level: "foundation", minutes: 15,
+          description: "Prevent silent tenfold errors by checking SI versus US units, physiological bounds, and exclusions before running clinical calculators.",
+          tags: ["calculators", "clinical-informatics", "patient-safety"],
+          steps: [
+            "Confirm measurement system (US vs SI) for every lab input — serum creatinine (mg/dL vs umol/L), glucose (mg/dL vs mmol/L), and bilirubin differ by 10x to 88x",
+            "Check the exact assay variant required (total vs ionized calcium, actual vs ideal body weight for Cockcroft-Gault, measured vs corrected sodium)",
+            "Validate physiological plausibility against reference bounds and refuse to guess or extrapolate missing parameters",
+            "Screen formula exclusions before scoring: steady-state renal equations fail in acute kidney injury, pediatrics, amputees, and pregnancy",
+            "Record formula methodology name, exact numeric inputs, and unit conversions alongside any computed triage output",
+            "Strip patient identifiers before invoking external scoring tools and gate results as clinician-verified decision support"
+          ],
+          pitfalls: [
+            "Passing umol/L creatinine directly into a mg/dL equation and flagging normal kidneys as stage 5 renal failure",
+            "Applying outpatient steady-state eGFR formulas to rapidly changing inpatient serum creatinine values"
+          ]
         }
       ]
     }
